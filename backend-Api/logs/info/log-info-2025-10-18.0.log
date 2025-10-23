@@ -1,0 +1,123 @@
+2025-10-18 14:46:59.706 [restartedMain] INFO  com.shanzhu.tourism.BackendApplication - Starting BackendApplication using Java 1.8.0_442 on 七又 with PID 3968 (E:\BaiduNetdiskDownload\出行旅游安排系统\tour-guide-new\backend-Api\target\classes started by z2395 in E:\BaiduNetdiskDownload\出行旅游安排系统\tour-guide-new\backend-Api)
+2025-10-18 14:46:59.710 [restartedMain] INFO  com.shanzhu.tourism.BackendApplication - The following profiles are active: dev
+2025-10-18 14:47:00.006 [restartedMain] INFO  o.s.b.d.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-18 14:47:00.006 [restartedMain] INFO  o.s.b.d.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-18 14:47:02.240 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode!
+2025-10-18 14:47:02.242 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-10-18 14:47:02.269 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 16 ms. Found 0 Redis repository interfaces.
+2025-10-18 14:47:02.669 [restartedMain] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2025-10-18 14:47:02.676 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-18 14:47:02.676 [restartedMain] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-18 14:47:02.676 [restartedMain] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.41]
+2025-10-18 14:47:02.729 [restartedMain] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-18 14:47:02.729 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2716 ms
+2025-10-18 14:47:03.020 [restartedMain] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2025-10-18 14:47:03.523 [restartedMain] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2025-10-18 14:47:04.598 [restartedMain] INFO  o.s.scheduling.concurrent.ThreadPoolTaskExecutor - Initializing ExecutorService 'applicationTaskExecutor'
+2025-10-18 14:47:04.809 [restartedMain] INFO  o.s.b.d.autoconfigure.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-10-18 14:47:04.838 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-18 14:47:04.859 [restartedMain] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2025-10-18 14:47:04.871 [restartedMain] INFO  com.shanzhu.tourism.BackendApplication - Started BackendApplication in 5.59 seconds (JVM running for 6.443)
+2025-10-18 14:47:04.876 [restartedMain] INFO  com.shanzhu.tourism.BackendApplication - =====================项目后端启动成功============================
+2025-10-18 14:47:19.356 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-18 14:47:19.356 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-10-18 14:47:19.358 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-10-18 14:47:21.085 [http-nio-8080-exec-32] INFO  c.s.t.c.attractions.SysAttractionsController - 获取推荐景点请求，JWT用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 请求头用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c
+2025-10-18 14:47:21.103 [http-nio-8080-exec-32] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始获取推荐景点，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 是否启用推荐算法: true
+2025-10-18 14:47:21.108 [http-nio-8080-exec-32] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法已启用，开始计算个性化推荐
+2025-10-18 14:47:21.120 [http-nio-8080-exec-32] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到评论数据数量: 5
+2025-10-18 14:47:21.121 [http-nio-8080-exec-32] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的评分数据数量: 5
+2025-10-18 14:47:21.121 [http-nio-8080-exec-32] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始执行推荐算法，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 评分数据数量: 5
+2025-10-18 14:47:21.126 [http-nio-8080-exec-32] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法返回结果数量: 4
+2025-10-18 14:47:21.142 [http-nio-8080-exec-32] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到景点数据数量: 8
+2025-10-18 14:47:21.142 [http-nio-8080-exec-32] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的产品数据数量: 8
+2025-10-18 14:47:21.158 [http-nio-8080-exec-32] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 成功获取推荐景点，数量: 4
+2025-10-18 14:47:21.158 [http-nio-8080-exec-32] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 返回推荐景点，数量: 4
+2025-10-18 14:47:21.158 [http-nio-8080-exec-32] INFO  c.s.t.c.attractions.SysAttractionsController - 为用户 8f6fa15c65ab217fd37acfc3294b0d0c 推荐了 4 个景点
+2025-10-18 14:47:26.681 [http-nio-8080-exec-8] INFO  c.s.t.c.attractions.SysAttractionsController - 获取推荐景点请求，JWT用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 请求头用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c
+2025-10-18 14:47:26.681 [http-nio-8080-exec-8] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始获取推荐景点，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 是否启用推荐算法: true
+2025-10-18 14:47:26.681 [http-nio-8080-exec-8] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法已启用，开始计算个性化推荐
+2025-10-18 14:47:26.684 [http-nio-8080-exec-8] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到评论数据数量: 5
+2025-10-18 14:47:26.684 [http-nio-8080-exec-8] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的评分数据数量: 5
+2025-10-18 14:47:26.684 [http-nio-8080-exec-8] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始执行推荐算法，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 评分数据数量: 5
+2025-10-18 14:47:26.685 [http-nio-8080-exec-8] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法返回结果数量: 4
+2025-10-18 14:47:26.690 [http-nio-8080-exec-8] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到景点数据数量: 8
+2025-10-18 14:47:26.690 [http-nio-8080-exec-8] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的产品数据数量: 8
+2025-10-18 14:47:26.699 [http-nio-8080-exec-8] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 成功获取推荐景点，数量: 4
+2025-10-18 14:47:26.699 [http-nio-8080-exec-8] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 返回推荐景点，数量: 4
+2025-10-18 14:47:26.699 [http-nio-8080-exec-8] INFO  c.s.t.c.attractions.SysAttractionsController - 为用户 8f6fa15c65ab217fd37acfc3294b0d0c 推荐了 4 个景点
+2025-10-18 14:47:30.450 [http-nio-8080-exec-51] INFO  c.s.t.c.attractions.SysAttractionsController - 获取推荐景点请求，JWT用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 请求头用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c
+2025-10-18 14:47:30.450 [http-nio-8080-exec-51] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始获取推荐景点，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 是否启用推荐算法: true
+2025-10-18 14:47:30.450 [http-nio-8080-exec-51] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法已启用，开始计算个性化推荐
+2025-10-18 14:47:30.451 [http-nio-8080-exec-51] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到评论数据数量: 5
+2025-10-18 14:47:30.451 [http-nio-8080-exec-51] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的评分数据数量: 5
+2025-10-18 14:47:30.451 [http-nio-8080-exec-51] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始执行推荐算法，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 评分数据数量: 5
+2025-10-18 14:47:30.451 [http-nio-8080-exec-51] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法返回结果数量: 4
+2025-10-18 14:47:30.456 [http-nio-8080-exec-51] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到景点数据数量: 8
+2025-10-18 14:47:30.456 [http-nio-8080-exec-51] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的产品数据数量: 8
+2025-10-18 14:47:30.463 [http-nio-8080-exec-51] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 成功获取推荐景点，数量: 4
+2025-10-18 14:47:30.463 [http-nio-8080-exec-51] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 返回推荐景点，数量: 4
+2025-10-18 14:47:30.463 [http-nio-8080-exec-51] INFO  c.s.t.c.attractions.SysAttractionsController - 为用户 8f6fa15c65ab217fd37acfc3294b0d0c 推荐了 4 个景点
+2025-10-18 14:47:50.386 [http-nio-8080-exec-67] INFO  c.s.t.c.attractions.SysAttractionsController - 获取推荐景点请求，JWT用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 请求头用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c
+2025-10-18 14:47:50.388 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始获取推荐景点，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 是否启用推荐算法: true
+2025-10-18 14:47:50.388 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法已启用，开始计算个性化推荐
+2025-10-18 14:47:50.391 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到评论数据数量: 5
+2025-10-18 14:47:50.391 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的评分数据数量: 5
+2025-10-18 14:47:50.392 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始执行推荐算法，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 评分数据数量: 5
+2025-10-18 14:47:50.392 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法返回结果数量: 4
+2025-10-18 14:47:50.396 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到景点数据数量: 8
+2025-10-18 14:47:50.396 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的产品数据数量: 8
+2025-10-18 14:47:50.402 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 成功获取推荐景点，数量: 4
+2025-10-18 14:47:50.402 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 返回推荐景点，数量: 4
+2025-10-18 14:47:50.402 [http-nio-8080-exec-67] INFO  c.s.t.c.attractions.SysAttractionsController - 为用户 8f6fa15c65ab217fd37acfc3294b0d0c 推荐了 4 个景点
+2025-10-18 14:47:58.583 [http-nio-8080-exec-98] INFO  c.s.t.c.attractions.SysAttractionsController - 获取推荐景点请求，JWT用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 请求头用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c
+2025-10-18 14:47:58.584 [http-nio-8080-exec-98] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始获取推荐景点，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 是否启用推荐算法: true
+2025-10-18 14:47:58.584 [http-nio-8080-exec-98] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法已启用，开始计算个性化推荐
+2025-10-18 14:47:58.585 [http-nio-8080-exec-98] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到评论数据数量: 5
+2025-10-18 14:47:58.585 [http-nio-8080-exec-98] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的评分数据数量: 5
+2025-10-18 14:47:58.585 [http-nio-8080-exec-98] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始执行推荐算法，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 评分数据数量: 5
+2025-10-18 14:47:58.586 [http-nio-8080-exec-98] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法返回结果数量: 4
+2025-10-18 14:47:58.589 [http-nio-8080-exec-98] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到景点数据数量: 8
+2025-10-18 14:47:58.589 [http-nio-8080-exec-98] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的产品数据数量: 8
+2025-10-18 14:47:58.595 [http-nio-8080-exec-98] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 成功获取推荐景点，数量: 4
+2025-10-18 14:47:58.595 [http-nio-8080-exec-98] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 返回推荐景点，数量: 4
+2025-10-18 14:47:58.595 [http-nio-8080-exec-98] INFO  c.s.t.c.attractions.SysAttractionsController - 为用户 8f6fa15c65ab217fd37acfc3294b0d0c 推荐了 4 个景点
+2025-10-18 14:53:27.537 [http-nio-8080-exec-14] INFO  c.s.t.c.attractions.SysAttractionsController - 获取推荐景点请求，JWT用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 请求头用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c
+2025-10-18 14:53:27.537 [http-nio-8080-exec-14] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始获取推荐景点，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 是否启用推荐算法: true
+2025-10-18 14:53:27.537 [http-nio-8080-exec-14] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法已启用，开始计算个性化推荐
+2025-10-18 14:53:27.538 [http-nio-8080-exec-14] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到评论数据数量: 5
+2025-10-18 14:53:27.538 [http-nio-8080-exec-14] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的评分数据数量: 5
+2025-10-18 14:53:27.539 [http-nio-8080-exec-14] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始执行推荐算法，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 评分数据数量: 5
+2025-10-18 14:53:27.539 [http-nio-8080-exec-14] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法返回结果数量: 4
+2025-10-18 14:53:27.541 [http-nio-8080-exec-14] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到景点数据数量: 8
+2025-10-18 14:53:27.541 [http-nio-8080-exec-14] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的产品数据数量: 8
+2025-10-18 14:53:27.545 [http-nio-8080-exec-14] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 成功获取推荐景点，数量: 4
+2025-10-18 14:53:27.545 [http-nio-8080-exec-14] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 返回推荐景点，数量: 4
+2025-10-18 14:53:27.545 [http-nio-8080-exec-14] INFO  c.s.t.c.attractions.SysAttractionsController - 为用户 8f6fa15c65ab217fd37acfc3294b0d0c 推荐了 4 个景点
+2025-10-18 14:53:28.319 [http-nio-8080-exec-54] INFO  c.s.t.c.attractions.SysAttractionsController - 获取推荐景点请求，JWT用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 请求头用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c
+2025-10-18 14:53:28.319 [http-nio-8080-exec-54] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始获取推荐景点，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 是否启用推荐算法: true
+2025-10-18 14:53:28.319 [http-nio-8080-exec-54] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法已启用，开始计算个性化推荐
+2025-10-18 14:53:28.321 [http-nio-8080-exec-54] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到评论数据数量: 5
+2025-10-18 14:53:28.321 [http-nio-8080-exec-54] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的评分数据数量: 5
+2025-10-18 14:53:28.321 [http-nio-8080-exec-54] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始执行推荐算法，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 评分数据数量: 5
+2025-10-18 14:53:28.321 [http-nio-8080-exec-54] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法返回结果数量: 4
+2025-10-18 14:53:28.323 [http-nio-8080-exec-54] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到景点数据数量: 8
+2025-10-18 14:53:28.323 [http-nio-8080-exec-54] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的产品数据数量: 8
+2025-10-18 14:53:28.327 [http-nio-8080-exec-54] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 成功获取推荐景点，数量: 4
+2025-10-18 14:53:28.327 [http-nio-8080-exec-54] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 返回推荐景点，数量: 4
+2025-10-18 14:53:28.327 [http-nio-8080-exec-54] INFO  c.s.t.c.attractions.SysAttractionsController - 为用户 8f6fa15c65ab217fd37acfc3294b0d0c 推荐了 4 个景点
+2025-10-18 15:13:08.798 [http-nio-8080-exec-67] INFO  c.s.t.c.attractions.SysAttractionsController - 获取推荐景点请求，JWT用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 请求头用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c
+2025-10-18 15:13:08.799 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始获取推荐景点，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 是否启用推荐算法: true
+2025-10-18 15:13:08.799 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法已启用，开始计算个性化推荐
+2025-10-18 15:13:08.801 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到评论数据数量: 5
+2025-10-18 15:13:08.801 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的评分数据数量: 5
+2025-10-18 15:13:08.801 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始执行推荐算法，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 评分数据数量: 5
+2025-10-18 15:13:08.801 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法返回结果数量: 4
+2025-10-18 15:13:08.804 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到景点数据数量: 8
+2025-10-18 15:13:08.804 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的产品数据数量: 8
+2025-10-18 15:13:08.809 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 成功获取推荐景点，数量: 4
+2025-10-18 15:13:08.809 [http-nio-8080-exec-67] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 返回推荐景点，数量: 4
+2025-10-18 15:13:08.809 [http-nio-8080-exec-67] INFO  c.s.t.c.attractions.SysAttractionsController - 为用户 8f6fa15c65ab217fd37acfc3294b0d0c 推荐了 4 个景点
+2025-10-18 17:47:53.070 [SpringContextShutdownHook] INFO  o.s.scheduling.concurrent.ThreadPoolTaskExecutor - Shutting down ExecutorService 'applicationTaskExecutor'
+2025-10-18 17:47:53.075 [SpringContextShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2025-10-18 17:47:53.080 [SpringContextShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed

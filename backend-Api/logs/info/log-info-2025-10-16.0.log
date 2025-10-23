@@ -1,0 +1,135 @@
+2025-10-16 10:46:17.283 [restartedMain] INFO  com.shanzhu.tourism.BackendApplication - Starting BackendApplication using Java 1.8.0_442 on 七又 with PID 24432 (E:\BaiduNetdiskDownload\出行旅游安排系统\源代码\backend-Api\target\classes started by z2395 in E:\BaiduNetdiskDownload\出行旅游安排系统\源代码\backend-Api)
+2025-10-16 10:46:17.286 [restartedMain] INFO  com.shanzhu.tourism.BackendApplication - The following profiles are active: dev
+2025-10-16 10:46:17.333 [restartedMain] INFO  o.s.b.d.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-16 10:46:17.341 [restartedMain] INFO  o.s.b.d.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-16 10:46:17.927 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode!
+2025-10-16 10:46:17.929 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-10-16 10:46:17.962 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 20 ms. Found 0 Redis repository interfaces.
+2025-10-16 10:46:18.377 [restartedMain] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8085 (http)
+2025-10-16 10:46:18.384 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8085"]
+2025-10-16 10:46:18.384 [restartedMain] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-16 10:46:18.385 [restartedMain] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.41]
+2025-10-16 10:46:18.442 [restartedMain] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-16 10:46:18.442 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1100 ms
+2025-10-16 10:46:18.764 [restartedMain] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2025-10-16 10:46:19.119 [restartedMain] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2025-10-16 10:46:19.138 [restartedMain] INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2025-10-16 10:46:19.141 [Druid-ConnectionPool-Create-802846566] INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2025-10-16 10:46:19.146 [restartedMain] INFO  o.s.b.a.l.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2025-10-16 10:52:18.778 [restartedMain] INFO  com.shanzhu.tourism.BackendApplication - Starting BackendApplication using Java 1.8.0_442 on 七又 with PID 8196 (E:\BaiduNetdiskDownload\出行旅游安排系统\源代码\backend-Api\target\classes started by z2395 in E:\BaiduNetdiskDownload\出行旅游安排系统\源代码\backend-Api)
+2025-10-16 10:52:18.780 [restartedMain] INFO  com.shanzhu.tourism.BackendApplication - The following profiles are active: dev
+2025-10-16 10:52:18.824 [restartedMain] INFO  o.s.b.d.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-16 10:52:18.824 [restartedMain] INFO  o.s.b.d.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-16 10:52:19.421 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode!
+2025-10-16 10:52:19.423 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-10-16 10:52:19.455 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 18 ms. Found 0 Redis repository interfaces.
+2025-10-16 10:52:19.893 [restartedMain] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8085 (http)
+2025-10-16 10:52:19.900 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8085"]
+2025-10-16 10:52:19.901 [restartedMain] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-16 10:52:19.901 [restartedMain] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.41]
+2025-10-16 10:52:19.957 [restartedMain] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-16 10:52:19.957 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1132 ms
+2025-10-16 10:52:20.261 [restartedMain] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2025-10-16 10:52:20.736 [restartedMain] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2025-10-16 10:52:21.846 [restartedMain] INFO  o.s.scheduling.concurrent.ThreadPoolTaskExecutor - Initializing ExecutorService 'applicationTaskExecutor'
+2025-10-16 10:52:22.041 [restartedMain] INFO  o.s.b.d.autoconfigure.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-10-16 10:52:22.077 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8085"]
+2025-10-16 10:52:22.101 [restartedMain] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8085 (http) with context path ''
+2025-10-16 10:52:22.108 [restartedMain] INFO  com.shanzhu.tourism.BackendApplication - Started BackendApplication in 3.836 seconds (JVM running for 4.958)
+2025-10-16 10:52:22.110 [restartedMain] INFO  com.shanzhu.tourism.BackendApplication - =====================项目后端启动成功============================
+2025-10-16 10:54:01.086 [http-nio-8085-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-16 10:54:01.086 [http-nio-8085-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-10-16 10:54:01.087 [http-nio-8085-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-10-16 10:54:01.323 [http-nio-8085-exec-2] INFO  com.shanzhu.tourism.handle.MyMetaObjectHandler - 公共字段自动填充[insert]...
+2025-10-16 10:54:08.163 [http-nio-8085-exec-13] INFO  c.s.t.c.attractions.SysAttractionsController - 获取推荐景点请求，JWT用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 请求头用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c
+2025-10-16 10:54:08.182 [http-nio-8085-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始获取推荐景点，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 是否启用推荐算法: true
+2025-10-16 10:54:08.188 [http-nio-8085-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法已启用，开始计算个性化推荐
+2025-10-16 10:54:08.200 [http-nio-8085-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到评论数据数量: 5
+2025-10-16 10:54:08.201 [http-nio-8085-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的评分数据数量: 5
+2025-10-16 10:54:08.202 [http-nio-8085-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始执行推荐算法，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 评分数据数量: 5
+2025-10-16 10:54:08.207 [http-nio-8085-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法返回结果数量: 4
+2025-10-16 10:54:08.218 [http-nio-8085-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到景点数据数量: 8
+2025-10-16 10:54:08.218 [http-nio-8085-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的产品数据数量: 8
+2025-10-16 10:54:08.233 [http-nio-8085-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 成功获取推荐景点，数量: 4
+2025-10-16 10:54:08.233 [http-nio-8085-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 返回推荐景点，数量: 4
+2025-10-16 10:54:08.233 [http-nio-8085-exec-13] INFO  c.s.t.c.attractions.SysAttractionsController - 为用户 8f6fa15c65ab217fd37acfc3294b0d0c 推荐了 4 个景点
+2025-10-16 10:54:46.161 [SpringContextShutdownHook] INFO  o.s.scheduling.concurrent.ThreadPoolTaskExecutor - Shutting down ExecutorService 'applicationTaskExecutor'
+2025-10-16 10:54:46.163 [SpringContextShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2025-10-16 10:54:46.167 [SpringContextShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2025-10-16 10:54:48.830 [restartedMain] INFO  com.shanzhu.tourism.BackendApplication - Starting BackendApplication using Java 1.8.0_442 on 七又 with PID 29912 (E:\BaiduNetdiskDownload\出行旅游安排系统\源代码\backend-Api\target\classes started by z2395 in E:\BaiduNetdiskDownload\出行旅游安排系统\源代码\backend-Api)
+2025-10-16 10:54:48.832 [restartedMain] INFO  com.shanzhu.tourism.BackendApplication - The following profiles are active: dev
+2025-10-16 10:54:48.871 [restartedMain] INFO  o.s.b.d.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-16 10:54:48.871 [restartedMain] INFO  o.s.b.d.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-16 10:54:49.327 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode!
+2025-10-16 10:54:49.328 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-10-16 10:54:49.349 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 14 ms. Found 0 Redis repository interfaces.
+2025-10-16 10:54:49.703 [restartedMain] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2025-10-16 10:54:49.710 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-10-16 10:54:49.710 [restartedMain] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-10-16 10:54:49.710 [restartedMain] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.41]
+2025-10-16 10:54:49.761 [restartedMain] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-10-16 10:54:49.762 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 890 ms
+2025-10-16 10:54:49.992 [restartedMain] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2025-10-16 10:54:50.382 [restartedMain] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2025-10-16 10:54:51.283 [restartedMain] INFO  o.s.scheduling.concurrent.ThreadPoolTaskExecutor - Initializing ExecutorService 'applicationTaskExecutor'
+2025-10-16 10:54:51.449 [restartedMain] INFO  o.s.b.d.autoconfigure.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-10-16 10:54:51.472 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-10-16 10:54:51.488 [restartedMain] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2025-10-16 10:54:51.495 [restartedMain] INFO  com.shanzhu.tourism.BackendApplication - Started BackendApplication in 3.102 seconds (JVM running for 3.926)
+2025-10-16 10:54:51.497 [restartedMain] INFO  com.shanzhu.tourism.BackendApplication - =====================项目后端启动成功============================
+2025-10-16 11:04:37.565 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-16 11:04:37.565 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-10-16 11:04:37.567 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-10-16 11:04:39.175 [http-nio-8080-exec-13] INFO  c.s.t.c.attractions.SysAttractionsController - 获取推荐景点请求，JWT用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 请求头用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c
+2025-10-16 11:04:39.190 [http-nio-8080-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始获取推荐景点，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 是否启用推荐算法: true
+2025-10-16 11:04:39.194 [http-nio-8080-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法已启用，开始计算个性化推荐
+2025-10-16 11:04:39.207 [http-nio-8080-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到评论数据数量: 5
+2025-10-16 11:04:39.209 [http-nio-8080-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的评分数据数量: 5
+2025-10-16 11:04:39.209 [http-nio-8080-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始执行推荐算法，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 评分数据数量: 5
+2025-10-16 11:04:39.218 [http-nio-8080-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法返回结果数量: 4
+2025-10-16 11:04:39.228 [http-nio-8080-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到景点数据数量: 8
+2025-10-16 11:04:39.228 [http-nio-8080-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的产品数据数量: 8
+2025-10-16 11:04:39.241 [http-nio-8080-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 成功获取推荐景点，数量: 4
+2025-10-16 11:04:39.241 [http-nio-8080-exec-13] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 返回推荐景点，数量: 4
+2025-10-16 11:04:39.241 [http-nio-8080-exec-13] INFO  c.s.t.c.attractions.SysAttractionsController - 为用户 8f6fa15c65ab217fd37acfc3294b0d0c 推荐了 4 个景点
+2025-10-16 11:04:58.645 [http-nio-8080-exec-80] INFO  c.s.t.c.attractions.SysAttractionsController - 获取推荐景点请求，JWT用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 请求头用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c
+2025-10-16 11:04:58.645 [http-nio-8080-exec-80] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始获取推荐景点，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 是否启用推荐算法: true
+2025-10-16 11:04:58.645 [http-nio-8080-exec-80] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法已启用，开始计算个性化推荐
+2025-10-16 11:04:58.648 [http-nio-8080-exec-80] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到评论数据数量: 5
+2025-10-16 11:04:58.649 [http-nio-8080-exec-80] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的评分数据数量: 5
+2025-10-16 11:04:58.649 [http-nio-8080-exec-80] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始执行推荐算法，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 评分数据数量: 5
+2025-10-16 11:04:58.649 [http-nio-8080-exec-80] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法返回结果数量: 4
+2025-10-16 11:04:58.652 [http-nio-8080-exec-80] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到景点数据数量: 8
+2025-10-16 11:04:58.652 [http-nio-8080-exec-80] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的产品数据数量: 8
+2025-10-16 11:04:58.659 [http-nio-8080-exec-80] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 成功获取推荐景点，数量: 4
+2025-10-16 11:04:58.659 [http-nio-8080-exec-80] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 返回推荐景点，数量: 4
+2025-10-16 11:04:58.659 [http-nio-8080-exec-80] INFO  c.s.t.c.attractions.SysAttractionsController - 为用户 8f6fa15c65ab217fd37acfc3294b0d0c 推荐了 4 个景点
+2025-10-16 11:04:59.564 [http-nio-8080-exec-89] INFO  c.s.t.c.attractions.SysAttractionsController - 获取推荐景点请求，JWT用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 请求头用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c
+2025-10-16 11:04:59.564 [http-nio-8080-exec-89] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始获取推荐景点，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 是否启用推荐算法: true
+2025-10-16 11:04:59.564 [http-nio-8080-exec-89] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法已启用，开始计算个性化推荐
+2025-10-16 11:04:59.567 [http-nio-8080-exec-89] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到评论数据数量: 5
+2025-10-16 11:04:59.567 [http-nio-8080-exec-89] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的评分数据数量: 5
+2025-10-16 11:04:59.567 [http-nio-8080-exec-89] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始执行推荐算法，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 评分数据数量: 5
+2025-10-16 11:04:59.567 [http-nio-8080-exec-89] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法返回结果数量: 4
+2025-10-16 11:04:59.570 [http-nio-8080-exec-89] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到景点数据数量: 8
+2025-10-16 11:04:59.571 [http-nio-8080-exec-89] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的产品数据数量: 8
+2025-10-16 11:04:59.577 [http-nio-8080-exec-89] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 成功获取推荐景点，数量: 4
+2025-10-16 11:04:59.577 [http-nio-8080-exec-89] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 返回推荐景点，数量: 4
+2025-10-16 11:04:59.577 [http-nio-8080-exec-89] INFO  c.s.t.c.attractions.SysAttractionsController - 为用户 8f6fa15c65ab217fd37acfc3294b0d0c 推荐了 4 个景点
+2025-10-16 11:05:03.805 [http-nio-8080-exec-44] INFO  c.s.t.c.attractions.SysAttractionsController - 获取推荐景点请求，JWT用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 请求头用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c
+2025-10-16 11:05:03.805 [http-nio-8080-exec-44] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始获取推荐景点，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 是否启用推荐算法: true
+2025-10-16 11:05:03.805 [http-nio-8080-exec-44] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法已启用，开始计算个性化推荐
+2025-10-16 11:05:03.807 [http-nio-8080-exec-44] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到评论数据数量: 5
+2025-10-16 11:05:03.808 [http-nio-8080-exec-44] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的评分数据数量: 5
+2025-10-16 11:05:03.808 [http-nio-8080-exec-44] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始执行推荐算法，用户ID: 8f6fa15c65ab217fd37acfc3294b0d0c, 评分数据数量: 5
+2025-10-16 11:05:03.808 [http-nio-8080-exec-44] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法返回结果数量: 4
+2025-10-16 11:05:03.811 [http-nio-8080-exec-44] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到景点数据数量: 8
+2025-10-16 11:05:03.811 [http-nio-8080-exec-44] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的产品数据数量: 8
+2025-10-16 11:05:03.817 [http-nio-8080-exec-44] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 成功获取推荐景点，数量: 4
+2025-10-16 11:05:03.818 [http-nio-8080-exec-44] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 返回推荐景点，数量: 4
+2025-10-16 11:05:03.818 [http-nio-8080-exec-44] INFO  c.s.t.c.attractions.SysAttractionsController - 为用户 8f6fa15c65ab217fd37acfc3294b0d0c 推荐了 4 个景点
+2025-10-16 11:44:29.604 [SpringContextShutdownHook] INFO  o.s.scheduling.concurrent.ThreadPoolTaskExecutor - Shutting down ExecutorService 'applicationTaskExecutor'
+2025-10-16 11:44:29.605 [SpringContextShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2025-10-16 11:44:29.606 [SpringContextShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
